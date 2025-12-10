@@ -1,0 +1,79 @@
+@font-face {
+  src: local('SuisseIntl');
+  src: url(../font/SuisseIntl-Book.woff);
+  font-family: 'Suisse';
+  font-weight: normal;
+}
+
+@font-face {
+  src: local('SuisseIntl');
+  src: url(../font/SuisseIntl-Bold.woff);
+  font-family: 'Suisse';
+  font-weight: bold;
+}
+
+html {
+  height: 100%; /*100% от высоты окна браузера (верстка на всю высоту экрана)*/
+  margin: 0;
+  -webkit-font-smoothing: antialiased; /*сглаживание шрифтов в Chrome и Safari*/
+}
+
+body {
+  background-color: #323131;
+  color: white;
+  position: relative;
+  max-width: 540px; /*максимальная ширина контента*/
+  min-height: 100%; /*заполняет всю доступную вертикальную область*/
+  margin: 0 auto;
+  font-family: 'Suisse';
+  box-sizing: border-box;
+  padding: 36px;
+}
+
+.header {
+  display: flex;
+  align-items: baseline; /*выравнивание flex-элементов по поперечной оси (тут по вертикали), чтобы их базовая линия (воображаемая линия, на которой располагаются буквы) совпала*/
+  justify-content: space-between; /*выравнивание flex-элементов по главной оси (тут по горизонтали), чтобы первый и последний эл-ты располагалисб близко к сторонам контейнера */
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 24px;
+  margin: 0;
+}
+
+.button {
+  width: 130px;
+  height: 40px;
+  padding-top: 10px;
+  box-sizing: border-box;
+  border: 1px solid white;
+  text-align: center;
+  font-size: 14px;
+  cursor: pointer; /*меняет курсор на указатель при наведении*/
+  transition: opacity 0.2s; /*плавный переход (длительность анимации 0.2 сек) для изм-ия прозрачности*/
+}
+
+.button:hover {
+  opacity: 0.5; /*прозрачность кнопки 50% при наведении на него курсора*/
+}
+
+.image {
+  width: 80%;
+  display: block;
+  margin: 60px auto 50px;
+}
+
+.advice {
+  font-size: 42px;
+  font-weight: bold;
+  line-height: 1.1; /*межстрочное расстояние 110% размера шрифта предотвращает слипание строк*/
+  margin-bottom: 70px;
+}
+
+.footer {
+  font-size: 16px;
+  margin: 0;
+  position: absolute; /*для фиксации футера на определенном расстоянии от нижнего края*/
+  bottom: 36px;
+}
